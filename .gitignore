@@ -1,0 +1,17 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-check-report.html
+
+# IDE/System Files
+.idea/
+.vscode/
+*.iml
+*.iws
+*.bak
+*.swp
+*~
+.DS_Store
